@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "used_this_run": [
+    {"channel": "IA AL ALCANCE", "species": "Channichthyidae pez hielo", "theme": "sangre sin hemoglobina y nidos de Weddell"},
+    {"channel": "Refugio en la Palabra", "theme": "Ana en Silo, oracion en silencio, canto"},
+    {"channel": "Anatomia del Engano", "theme": "tres tipos de lagrimas, vainilla mostaza fenogreco tomillo sesamo"}
+  ],
+  "do_not_repeat_next": ["pez hielo","channichthyidae","chaenocephalus","neopagetopsis","ana silo","lagrimas","vainilla","mostaza","fenogreco","tomillo","sesamo","wombat","kakapo","hoacin","saiga","hioides","turritopsis","barreleye","higado","estornudo","pedro","ruth","techo"]
+}
